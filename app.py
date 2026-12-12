@@ -61,9 +61,10 @@ st.markdown("""
 Shown are the Stock Price of the selected stock.
 
 **Credits**
-- App Built By Harshit Varshney (0901CS233D07) & Lokendra Sharma (0901CS233D08)
+- App Built By Tanuj Jain
 - Built in Python using Streamlit, cufflinks, pandas, datetime, plotly and yfinance libraries.
 """)
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 
 st.write("--------")
 #sidebar
