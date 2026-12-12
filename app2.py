@@ -18,6 +18,7 @@ Shown are the Stock Price of the selected stock.
 -App Built By Tanuj Jain \n
 -Built in Python using Streamlit,cufflinks,pandas,datetime,plotly and yfinance libraries.
 """)
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 
 st.write("--------")
 #sidebar
